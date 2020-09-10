@@ -2,7 +2,7 @@
 
 We are very used to interacting with apps through a GUI (using clicks, drop-downs, buttons, etc).  BUT Python is text-based and so doesn't have a GUI built in.  There is, however, a Python library that you can use to add a graphical user interface.
 
-[Install graphical user interface](){: name="install"}
+[Install graphical user interface](install)
 
 {:install}
 ## Install the library PySimpleGUI
