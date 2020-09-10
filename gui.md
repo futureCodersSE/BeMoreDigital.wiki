@@ -3,7 +3,7 @@
 We are very used to interacting with apps through a GUI (using clicks, drop-downs, buttons, etc).  BUT Python is text-based and so doesn't have a GUI built in.  There is, however, a Python library that you can use to add a graphical user interface.
 
 [Install graphical user interface](##Install-the-library-PySimpleGUI)
-
+[Creating a window](##Creating-a-window)
 
 ## Install the library PySimpleGUI
 
@@ -22,7 +22,7 @@ at the top (where you always use import).  NOW, every time you want to do someth
 
 HAVE A GO!  CREATE A FILE CALLED GUI.py
 
-# Creating a window
+## Creating a window
 
 1.  Create a window
 In GUI.py, add the import statement above, then add the following lines:
