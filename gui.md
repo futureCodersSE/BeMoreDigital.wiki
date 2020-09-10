@@ -25,8 +25,31 @@ HAVE A GO!  CREATE A FILE CALLED GUI.py
 In GUI.py, add the import statement above, then below it, add the following lines:
 
 ```
-layout = []
+# open window
+layout = [   
+    [sg.Text('Hello World')]
+]
 window = sg.Window('title', layout, size=(500,500))
+event, values = window.read()
 
 ```
-Run the program.
+
+_layout_ is where you will define what goes in the window  
+_event_ will pick up things that happen in the window (clicks, typing, etc),
+_values_ will eventually collect any data that is added in the window (in text boxes, drop downs, etc)  
+ 
+**Run the program.**
+
+Now experiment:  
+1. change the window's title and size  
+2. change the text that is shown  
+3. change layout to add a second line of text as shown
+```
+layout = [   
+    [sg.Text('Hello World')],
+    [sg.Text('How are things?')]
+]
+
+```
+4.  Add a third line of text  
+
