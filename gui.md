@@ -2,6 +2,9 @@
 
 We are very used to interacting with apps through a GUI (using clicks, drop-downs, buttons, etc).  BUT Python is text-based and so doesn't have a GUI built in.  There is, however, a Python library that you can use to add a graphical user interface.
 
+[Install graphical user interface](){: name="install"}
+
+{:install}
 ## Install the library PySimpleGUI
 
 To do this, in the terminal window in Visual Studio Code, type:
@@ -22,15 +25,17 @@ HAVE A GO!  CREATE A FILE CALLED GUI.py
 # Creating a window
 
 1.  Create a window
-In GUI.py, add the import statement above, then below it, add the following lines:
+In GUI.py, add the import statement above, then add the following lines:
 
 ```
-# open window
+# define window layout
 layout = [   
     [sg.Text('Hello World')]
 ]
+# open the window, wait for things to happen and respond, then close
 window = sg.Window('title', layout, size=(500,500))
 event, values = window.read()
+window.close()
 
 ```
 
@@ -52,4 +57,34 @@ layout = [
 
 ```
 4.  Add a third line of text  
+
+# Changing the colour scheme
+
+You can change the look of the window by choosing a colour theme.
+
+Try this:
+```
+# set colour scheme
+sg.theme('DarkTeal1')
+
+# define window layout
+layout = [   
+    [sg.Text('Hello World')]
+]
+
+# open the window, wait for things to happen and respond, then close
+window = sg.Window('title', layout, size=(500,500))
+event, values = window.read()
+window.close()
+
+### Preview the themes so that you can choose
+1.  Make a new file called themes.py
+2.  Add the following code:
+```
+import PySimpleGUI as sg
+sg.preview_all_look_and_feel_themes()
+
+```
+3. Run the code.  You will see all the available themes. Each has a name that you will use to set that theme.  Choose a theme.  
+4. Now go back to your original file and change the theme to one of the available themes.  
 
