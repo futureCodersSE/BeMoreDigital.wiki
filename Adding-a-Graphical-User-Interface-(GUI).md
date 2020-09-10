@@ -8,6 +8,7 @@ In this tutorial you are going to learn how to write a Python function to show t
 [Changing the colour scheme](#Changing-the-colour-scheme)  
 [Adding variable items](#Adding-variable-items)  
 [Adding a list of items](#Adding-a-list-of-items)  
+[Challenge](#Challenge)
 
 # Install the library PySimpleGUI
 
