@@ -2,7 +2,7 @@
 
 You can download Python from [here](https://www.python.org/downloads/)  
 
-You should see the version for your own operating system in the yellow button
+You should see your own operating system in the yellow text, check that it is correct and click the download button.   
 ![Python Download](https://fc-workshop-resources.s3.eu-west-2.amazonaws.com/Python/PythonDownload.png)  
 
 
