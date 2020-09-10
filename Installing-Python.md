@@ -1,5 +1,3 @@
-# Installing Python on your computer
-
 You can download Python from [here](https://www.python.org/downloads/)  
 
 This page has an easy to follow guide to installation: [Installing Python](https://datatofish.com/install-python/) **NOTE**: in Step 3 you should check the box that says **Add Python 3.8 to the PATH**  
