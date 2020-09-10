@@ -82,6 +82,7 @@ window.close()
 2.  Add the following code:
 ```
 import PySimpleGUI as sg
+
 sg.preview_all_look_and_feel_themes()
 
 ```
