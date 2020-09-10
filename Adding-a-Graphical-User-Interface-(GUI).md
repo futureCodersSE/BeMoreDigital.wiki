@@ -1,5 +1,8 @@
 We are very used to interacting with apps through a GUI (using clicks, drop-downs, buttons, etc).  BUT Python is text-based and so doesn't have a GUI built in.  There is, however, a Python library that you can use to add a graphical user interface.
 
+In this tutorial you are going to learn how to write a Python function to show this window:
+![My To Do List](https://fc-workshop-resources.s3.eu-west-2.amazonaws.com/Python/MyToDoList.png)
+
 [Install graphical user interface](#Install-the-library-PySimpleGUI)  
 [Creating a window](#Creating-a-window)  
 [Changing the colour scheme](#Changing-the-colour-scheme)  
