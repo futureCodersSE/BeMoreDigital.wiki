@@ -59,7 +59,7 @@ layout = [
 ```
 4.  Add a third line of text  
 
-#Changing the colour scheme
+# Changing the colour scheme
 
 You can change the look of the window by choosing a colour theme.
 
@@ -88,5 +88,3 @@ sg.preview_all_look_and_feel_themes()
 ```
 3. Run the code.  You will see all the available themes. Each has a name that you will use to set that theme.  Choose a theme.  
 4. Now go back to your original file and change the theme to one of the available themes.  
-
-#install
