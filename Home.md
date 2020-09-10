@@ -3,10 +3,10 @@
 ## You will find information pages covering the skills you will need on this programme. We hope you find it useful.
 
 ### Pages:
-1. [Installing Python](https://github.com/futureCodersSE/BeMoreDigital/wiki/installingpython)
+1. [Installing Python](https://github.com/futureCodersSE/BeMoreDigital/wiki/Installing-Python)
 2. [Learn Python Trinket course](https://trinket.io/courses/join/hBHVHB)  
 3. [SQLite database](https://github.com/futureCodersSE/BeMoreDigital/wiki/sqlite)  
-3. [Working with databases in Python](https://github.com/futureCodersSE/BeMoreDigital/wiki/workingwithdatabases)  
+3. [Working with databases in Python](https://github.com/futureCodersSE/BeMoreDigital/wiki/working-with-databases)  
 4. [Adding a graphical user interface to a Python app](https://github.com/futureCodersSE/BeMoreDigital/wiki/gui)  
 
 
