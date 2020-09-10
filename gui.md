@@ -2,9 +2,9 @@
 
 We are very used to interacting with apps through a GUI (using clicks, drop-downs, buttons, etc).  BUT Python is text-based and so doesn't have a GUI built in.  There is, however, a Python library that you can use to add a graphical user interface.
 
-[Install graphical user interface](##Install-the-library-PySimpleGUI)
-[Creating a window](##Creating-a-window)
-[Changing the colour scheme](##Changing-the-colour-scheme)
+[Install graphical user interface](##Install-the-library-PySimpleGUI)  
+[Creating a window](##Creating-a-window)  
+[Changing the colour scheme](#Changing-the-colour-scheme)  
 
 ##Install the library PySimpleGUI
 
@@ -59,7 +59,7 @@ layout = [
 ```
 4.  Add a third line of text  
 
-##Changing the colour scheme
+#Changing the colour scheme
 
 You can change the look of the window by choosing a colour theme.
 
