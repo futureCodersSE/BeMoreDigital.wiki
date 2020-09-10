@@ -76,6 +76,7 @@ window = sg.Window('title', layout, size=(500,500))
 event, values = window.read()
 window.close()
 
+```
 ### Preview the themes so that you can choose
 1.  Make a new file called themes.py
 2.  Add the following code:
