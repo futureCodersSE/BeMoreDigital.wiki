@@ -5,7 +5,7 @@
 ### Pages:
 1. [Installing Python](https://github.com/futureCodersSE/BeMoreDigital/wiki/Installing-Python)
 2. [Learn Python Trinket course](https://trinket.io/courses/join/hBHVHB)  
-3. [SQLite database](https://github.com/futureCodersSE/BeMoreDigital/wiki/sqlite)  
+3. [SQLite database](https://github.com/futureCodersSE/BeMoreDigital/wiki/Using-SQLite-to-work-with-databases)  
 3. [Working with databases in Python](https://github.com/futureCodersSE/BeMoreDigital/wiki/working-with-databases)  
 4. [Adding a graphical user interface to a Python app](https://github.com/futureCodersSE/BeMoreDigital/wiki/Adding-a-Graphical-User-Interface-(GUI))  
 
