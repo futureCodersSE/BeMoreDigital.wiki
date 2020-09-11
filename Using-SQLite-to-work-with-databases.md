@@ -21,13 +21,13 @@ Your sqlite software should now be stored at C:/sqlite and you should know how t
 So that you can get started on learning how to read from a database, add records to it, update and delete, you can download a database from the SQLTutorial site (called chinook) and practice on that.  You will learn how to connect to the database and look at its tables through the command line.
 
 ## To get ready to use the database
-In Windows Explorer, open your Documents folder and create a new folder called DatabasePractice.  You will add the database to this folder when you download it.
+In Windows Explorer, open your Documents folder and **create a new folder called **DatabasePractice**.  You will add the database to this folder when you download it.
 
 In Visual Studio Code, select Open Folder from the File menu and select the DatabasePractice folder.
 
-Select New Terminal from the Terminal menu.  Now you are ready to download the database and start to use it.  Leave Visual Studio Code open while you go [here](https://cdn.sqlitetutorial.net/wp-content/uploads/2018/03/chinook.zip) to download and inspect the database. 
+Select **New Terminal** from the Terminal menu.  Now you are ready to download the database and start to use it.  Leave Visual Studio Code open while you go [here](https://cdn.sqlitetutorial.net/wp-content/uploads/2018/03/chinook.zip) to download and inspect the database. 
 
-You will see that a zip file, called chinook.zip has downloaded and is in your Downloads folder.  Right-click on the folder, select Extract All... and browse to your DatabasePractice folder.  Click Extract to put the database into your folder.
+You will see that a zip file, called **chinook.zip** has downloaded and is in your Downloads folder.  Right-click on the folder, select Extract All... and browse to your DatabasePractice folder.  Click **Extract **to put the database into your folder.
 
 Now go back to Visual Studio Code   ADD SCREENSHOT FROM DOWNLOADS
 
