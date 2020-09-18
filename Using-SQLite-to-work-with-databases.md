@@ -29,11 +29,11 @@ Select **New Terminal** from the Terminal menu.  Now you are ready to download t
 
 You will see that a zip file, called **chinook.zip** has downloaded and is in your Downloads folder.  Right-click on the folder, select Extract All... and browse to your DatabasePractice folder.  Click **Extract** to put the database into your folder.
 
-Now go back to Visual Studio Code
+Now go back to Visual Studio Code  
 ![chinook database](https://fc-workshop-resources.s3.eu-west-2.amazonaws.com/Python/chinook.png)
 
 
-[Home](https://github.com/futureCodersSE/BeMoreDigital/wiki)  ||  [Next]()
+[Home](https://github.com/futureCodersSE/BeMoreDigital/wiki)  ||  [Next](https://github.com/futureCodersSE/BeMoreDigital/wiki/working-with-databases)
 
 
 
